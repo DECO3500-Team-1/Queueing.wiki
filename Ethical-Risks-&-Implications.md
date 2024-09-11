@@ -1,0 +1,3 @@
+* Teams are asked throughout the design process, to consider their work through the lens of the Ethics for Interaction Design framework (Loke & Matthews, 2020) and the potential ethical risks in the project being adopted widely. 
+* Teams should provide, on a dedicated WIKI page, their assessment of the ethical risks and implications of their project. 
+* The resources at Ethics for Designers (www.ethicsfordesigners.com) may assist in this process – in particular the Ethical Disclaimer canvas will assist.
