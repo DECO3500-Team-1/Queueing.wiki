@@ -1,0 +1,1 @@
+Changes made/insights gained after stand-up two
