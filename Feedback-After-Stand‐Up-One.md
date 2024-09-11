@@ -1,0 +1,1 @@
+Changes we made/insights we gained from this stand-up
