@@ -3,5 +3,5 @@ Use the following links to navigate our pages :)
 
 * Stand-Up Sessions
 * Ethical Risks & Implications 
-* Design Process Overview
+* [Design Process Overview](https://github.com/DECO3500-Team-1/Queueing/wiki/Design-Process-Overview)
 
