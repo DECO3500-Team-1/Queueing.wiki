@@ -1,6 +1,9 @@
-# Welcome to the Queueing wiki!
+# Welcome to the Thrill Seeker's wiki page!
+Our domain: Improving Movie World Patron Satisfaction and Experience while Queuing for the DC Rivals Hypercoaster
 
-## Use the following links to navigate our pages :)
+Our Team Charter: https://drive.google.com/file/d/1jHOqYRsTJUMcJz7WXZ9RAVqqxF_n_An0/view?usp=sharing
+
+## Use the following links to navigate our wiki pages:
 
 * ### [Stand-Up Sessions](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Sessions)
 * ### [Ethical Risks & Implications](https://github.com/DECO3500-Team-1/Queueing/wiki/Ethical-Risks-&-Implications)
