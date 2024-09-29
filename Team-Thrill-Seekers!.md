@@ -4,6 +4,7 @@ Improving Movie World Patron Satisfaction and Experience while Queuing for the D
 
 ### Our Team Charter: 
 https://drive.google.com/file/d/1jHOqYRsTJUMcJz7WXZ9RAVqqxF_n_An0/view?usp=sharing
+![](C:\Users\61424\OneDrive\Desktop\deco3500\wiki header image.jpg)
 
 ## Use the following links to navigate our wiki pages:
 
