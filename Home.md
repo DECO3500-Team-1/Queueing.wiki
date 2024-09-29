@@ -1,4 +1,5 @@
 # Welcome to the Thrill Seeker's wiki page!
+> Please use the links in the Sidebar to navigate our wiki pages
 ### Our Team Charter: 
 [ThrillSeekers_Charter.pdf](https://github.com/user-attachments/files/17178274/ThrillSeekers_Charter.pdf)
 
@@ -6,13 +7,31 @@
 ### Our domain: 
 Improving Movie World Patron Satisfaction and Experience while Queuing for the DC Rivals Hypercoaster
 
-![wiki header image](https://github.com/user-attachments/assets/4af9f41b-34d4-49e8-8642-1c0119648ab2)
+![banner](https://github.com/user-attachments/assets/741708b8-4651-4d98-9510-31882d609794)
 
 
-## Use the following links to navigate our wiki pages:
+## About Us
+<img width="855" alt="Our team" src="https://github.com/user-attachments/assets/c94c781e-8285-4f78-b806-0b8cf3426cfa">
 
-* ### [Stand-Up Sessions](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Sessions)
-* ### [Ethical Risks & Implications](https://github.com/DECO3500-Team-1/Queueing/wiki/Ethical-Risks-&-Implications)
-* ### [Design Process Overview](https://github.com/DECO3500-Team-1/Queueing/wiki/Design-Process-Overview)
+### Our Strengths
+
+**Team Collaboration:** 
+
+* Through effective communication and teamwork, we ensure that each member’s expertise is fully utilized, resulting in seamless collaboration.
+
+**Front-End Development:** 
+
+* We have experience in creating interactive user interfaces using JavaScript, HTML, and CSS, ensuring a smooth experience across all devices.
+
+**Back-End Development:** 
+
+* Our expertise in Python, Java, and SQL allows us to build scalable and reliable server-side systems that support our applications.
+
+**Creative Problem Solving:** 
+
+* Our critical and creative thinking, offering innovative solutions to complex challenges and pushing the boundaries of conventional design.
+
+
+
 
 
