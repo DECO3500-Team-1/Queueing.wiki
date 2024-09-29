@@ -1,7 +1,7 @@
 
 <img width="264" alt="side header" src="https://github.com/user-attachments/assets/a7fc94df-6d5d-4fdc-9c70-84b6f5f11ca0">
 
-  * [Home](https://github.com/DECO3500-Team-1/Queueing/wiki/Team-Thrill-Seekers!)
+  * [Home](https://github.com/DECO3500-Team-1/Queueing/wiki)
   * [Stand-Up Sessions](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Sessions)
     * [Before Stand-up 1](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-One)
     * [After Stand-up 1](https://github.com/DECO3500-Team-1/Queueing/wiki/Feedback-After-Stand%E2%80%90Up-One)
