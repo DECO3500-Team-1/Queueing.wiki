@@ -1,8 +1,8 @@
 # Welcome to the Thrill Seeker's wiki page!
-## Our domain: 
+# Our domain: 
 Improving Movie World Patron Satisfaction and Experience while Queuing for the DC Rivals Hypercoaster
 
-## Our Team Charter: 
+# Our Team Charter: 
 https://drive.google.com/file/d/1jHOqYRsTJUMcJz7WXZ9RAVqqxF_n_An0/view?usp=sharing
 
 ## Use the following links to navigate our wiki pages:
