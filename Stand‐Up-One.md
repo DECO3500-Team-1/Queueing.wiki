@@ -3,13 +3,17 @@
 ***
 
 
-1. Research, Observations & Interviews
+# Primary Literature Research
 
 
-2. Brainstorming
+# Interviews about the domain and problem space
 
 
-3. Ideation Process
+# Observations
 
 
-4. Design Process
+Experience Requirements & User Flow Diagrams during Ideation process
+
+
+First Iteration of Figma Prototypes
+
