@@ -67,3 +67,47 @@ Interviewee 3:
 * Looking out for disabilities/children/shorter people and how is their involvement impacted?
 * Recommends looking into epilepsy and screen lights etc
 * Mentions weather concerns and if it’s usable/still fun in rain or sun
+
+## User Testing & Screen Design
+To test the design of what the screen would like, we put it in front of some potential users (in our age demographic and had been to Movie Worlds’ DC Hypercoaster). There were only a couple of simple questions to be asked and more for them to give their feedback on how they think it would look. The screens they were shown to provide feedback are shown below, followed by the questions
+
+<img width="464" alt="Picture2" src="https://github.com/user-attachments/assets/85339e28-1c98-443f-aa9c-fd990a55d66c">
+
+<img width="456" alt="Picture3" src="https://github.com/user-attachments/assets/a1e7533f-f126-4deb-8125-53b3dfed6e92">
+
+
+### Findings from Interviews:
+
+**What are your initial thoughts on the design of the prototype’s screen?**
+													
+Interviewee 1:
+“Yeah I think it looks good. I like the background images… They would I don’t know, make me feel like I’m playing as that character I guess”
+
+Interviewee 2:
+“Um, I would say it’s nice. I like that it’s not too messy, though I think there are too many target things on the screen, it might look a bit better if there were fewer.
+
+**What are some improvements you would add?**
+
+Interviewee 1:
+“I think the targets need to be made more visible, like blinking or lit up more. I don’t know I just think it would be cooler if they were more engaging. They also don’t really look like targets you know? I wouldn’t be inclined to shoot them as much. Maybe if they were coming straight for me I would.”
+
+Interviewee 2:
+“Um, yeah like I said, less targets would be good and I don’t really like the colour of the bullets, I think they should be changed. Um, I would say a black colour, I’m not sure, they just look quite hard to see is all.
+
+## Figma Prototyping:
+### Iteration 1:
+
+![iteration 1](https://github.com/user-attachments/assets/bd42285e-364d-4530-bff4-8cd614219596)
+
+
+
+### Iteration 2:
+
+<img width="1121" alt="iteration 2" src="https://github.com/user-attachments/assets/ac4ec4b6-f4b0-4024-b2fe-89eec5501e74">
+
+
+## Reflection:
+
+Creating drawings for all our ideas and writing down (and dating) all the concepts that we came up with was a useful part of the design process. Through this, we were able to keep track of the aspects that we liked and note why we liked some things and why didn’t like others. Having ideas iterated upon helped the process of getting to our final result, which ended up as a sketch based on the drawings done from the original ideas. 
+
+The prototypes helped visualize the concept and provided a foundation for team discussions, improving the design process and enabling effective feedback collection during user testing.
