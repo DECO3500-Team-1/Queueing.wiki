@@ -1,7 +1,8 @@
 # Final Github Prototype:
 During the creation of the prototype, the coding part came too late in the process and so we weren’t able to sufficiently test the interaction of the functional aspects of the project. This had some drastic effects during the final exhibition as some parts could have been easily fixed and had some negative effects on the interaction. These included things like the user's arms not moving in all directions (as there were only 3 directions the user could shoot). Another part was that trying to mimic the user moving their arms was quite confusing and if we had a projector, watching the user from behind would have been easier and made much more sense.
 
-![IMG_7620](https://github.com/user-attachments/assets/9156363b-6ea8-4717-bfc5-8f3b09203468)
+
+![IMG_7620](https://github.com/user-attachments/assets/a8b33f24-ca25-4121-b651-430da2406ac5)
 
 
 
