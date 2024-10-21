@@ -53,5 +53,49 @@ _Insert "User storyboards" here again to emphasise the alignment of the user exp
 
 
 ## Work Allocation
-* Include a list of who did what in the project.
+### Emily:
+Stand-Up 1:
+
+* Experience Requirements & User Flow Diagrams during Ideation process
+* Wiki Design & Organisation
+
+Stand-Up 2 and Exhibit:
+
+* Poster
+* Final Iteration of Exhibit Brochures
+* Script for Exhibit
+* Design Process Overview
+
+### Jiaruo:
+Stand-Up 1:
+
+* First Iteration of Figma Prototypes
+
+Stand-Up 2 and Exhibit:
+
+* First Iteration of Exhibit Brochures
+* Ethical Considerations
+
+### Anthony:
+Stand-Up 1:
+
+* Team Charter
+
+Stand-Up 2 and Exhibit:
+
+* GitHub prototype – final Iteration
+
+### William:
+Stand-Up 1:
+
+* Primary Literature Research
+* Interviews about the domain and problem space
+* Observations
+
+Stand-Up 2 and Exhibit:
+
+* User testing – Design Concept Interviews
+* User Testing – Screen Design
+* GitHub prototype – Initial Iteration
+
 
