@@ -54,3 +54,31 @@ Physical installations, themed props, or game elements will utilize sustainable 
 **Energy-Efficient Solutions:**
 
 AR features and any digital displays will be optimized for energy efficiency. The design will consider device battery life, power consumption, and environmental impact to maintain a balance between engaging digital experiences and sustainable resource use.
+
+
+# Ethical Responsibilities and Boundaries
+
+## What We Take Responsibility For
+
+**Safe and Enjoyable User Experience:**
+ 
+Ensuring both physical safety and emotional well-being by designing experiences that are safe, comfortable, and fun for all users.
+
+**Inclusive and Accessible Design:**
+ 
+Prioritizing universal access and equitable participation by developing experiences that can be enjoyed by all patrons, regardless of age, ability, or technology access.
+
+**Transparent and Ethical Data Practices:**
+ 
+Providing clear communication on data use, obtaining informed consent, and offering users control over their personal information. All data will be securely handled, with user privacy respected.
+
+## What We Do Not Take Responsibility For
+
+**Non-design-related Health and Safety:**
+ 
+Broader health concerns, emergencies, or incidents outside the scope of our interactive activities fall under the responsibility of park management and staff.
+
+**Overall, Park Security and Enforcement:**
+ 
+Physical security, enforcement of park rules, and handling of inappropriate behavior outside the queue activities are managed by the park’s dedicated personnel and policies.
+
