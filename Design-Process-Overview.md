@@ -41,7 +41,8 @@ We moved from ideation to low-fidelity prototyping, creating wireframes and inte
 _Insert "Screenshots of Figma prototype/wireframes of solution" here to illustrate the early stages of prototyping and how the ideas were being shaped into actionable designs._
 
 As we transitioned to high-fidelity prototypes, we incorporated AR features and multiplayer game modes. User testing revealed positive feedback regarding the multiplayer games and AR scavenger hunts, which were perceived as engaging and easy to use. However, users raised concerns about AR distractions, which led us to limit AR usage to specific areas and refine safety measures to ensure the queue experience remained enjoyable and safe.
-Insert "User storyboards that show the average user experience using our solution" here to demonstrate how the user experience was tested and refined.
+
+__Insert "User storyboards that show the average user experience using our solution" here to demonstrate how the user experience was tested and refined.
 
 ### Thematic Consistency and Immersion
 Maintaining thematic consistency with the DC Comics universe was a core focus throughout the process. Every game, AR interaction, and display was designed to create a cohesive, immersive experience that tied into the DC Rivals HyperCoaster, ensuring both engagement and alignment with the ride's theme.
