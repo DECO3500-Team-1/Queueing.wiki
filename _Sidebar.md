@@ -2,7 +2,7 @@
 <img width="264" alt="side header" src="https://github.com/user-attachments/assets/a7fc94df-6d5d-4fdc-9c70-84b6f5f11ca0">
 
   * [Home](https://github.com/DECO3500-Team-1/Queueing/wiki)
-  * [The Project Timeline](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Sessions)
+  * [The Project Timeline](https://github.com/DECO3500-Team-1/Queueing/wiki/The-Project-Timeline)
     * [Stand-up 1](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-One)
     * [Stand-up 2](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Two)
     * [Exhibit](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-Two)
