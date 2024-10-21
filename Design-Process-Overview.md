@@ -2,7 +2,8 @@
 * link to this up front so we see it first;
 
 ## Prototype
-* Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
+**Link to Prototype:** [here](https://github.com/DECO3500-Team-1/Queueing)
+
 
 ## Summary
 ### Problem Space
