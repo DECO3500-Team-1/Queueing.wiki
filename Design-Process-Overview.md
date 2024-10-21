@@ -1,5 +1,5 @@
 ## Conference poster & Promotional Material
-* link to this up front so we see it first;
+**Link to Poster:** [here](https://drive.google.com/file/d/17yOYxMUqoaFkktEDac_KvksIld6IYXO9/view?usp=sharing)
 
 ## Prototype
 **Link to Prototype:** [here](https://github.com/DECO3500-Team-1/Queueing)
@@ -53,6 +53,3 @@ _Insert "User storyboards" here again to emphasise the alignment of the user exp
 ## Work Allocation
 * Include a list of who did what in the project.
 
-## General Info
-* Aim for no more than 1,000 words plus images. 
-* References not included in count.Reference in any style but be consistent. 
