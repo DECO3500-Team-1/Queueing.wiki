@@ -16,6 +16,8 @@ The line was shaded for the first 45 minutes, with about half the crowd wearing 
 
 The queue was quieter at the back, but as people got closer to the front, faint music mingled with the ride’s noise creating a more excitable environment. The fast track lane saw little use, with only two pairs lining up over the course of the day.
 
+Raw Observational Data: [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observation-Data)
+
 
 ![Hypercoaster Queue](https://github.com/user-attachments/assets/d0519f99-9973-4f7a-bd52-e89cd72b4a01)
 
