@@ -1,5 +1,11 @@
-## Conference poster & Promotional Material
+## Conference poster
 **Link to Poster:** [here](https://drive.google.com/file/d/17yOYxMUqoaFkktEDac_KvksIld6IYXO9/view?usp=sharing)
+
+**Link to Brochure 1:** [here](https://drive.google.com/file/d/1Xnp6ZlOFYb7rXVD2WgxaS9GT9ZhTnPCu/view?usp=sharing)
+
+**Link to Brochure 2:** [here](https://drive.google.com/file/d/1H0j0tZRi_6iYhNLqaubRDJjBnkxmj98G/view?usp=sharing)
+
+
 
 ## Prototype
 **Link to Prototype:** [here](https://github.com/DECO3500-Team-1/Queueing)
