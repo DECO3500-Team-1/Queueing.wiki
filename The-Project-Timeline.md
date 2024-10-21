@@ -3,7 +3,7 @@
 
 
 ## Before Week 10
-* ### [Stand-Up Two](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-One)
+* ### [Stand-Up Two](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Two)
 
 
 ## Exhibit in Week 12
