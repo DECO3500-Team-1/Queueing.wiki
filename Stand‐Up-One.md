@@ -46,6 +46,9 @@ In the last interview, the rider gave the queue experience rating of 10, largely
 **Raw Observational Interview Data:** [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observational-Interview-Data)
 
 # Experience Requirements & User Flow Diagrams during Ideation process
+
+**Link to User Flow Diagrams:** [here](https://miro.com/app/board/uXjVKh-RD8w=/?share_link_id=633274732396)
+
 ## Experience Requirement: Engagement 
 The ability of the solution to actively involve patrons and prevent boredom during the queueing process.
 
