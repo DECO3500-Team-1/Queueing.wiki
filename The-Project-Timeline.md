@@ -1,9 +1,9 @@
 ## Before Week 8
-* ### [Stand-Up One](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-One)
+* ### [Stand-Up One](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-One)
 
 
 ## Before Week 10
-* ### [Stand-Up Two](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-Two)
+* ### [Stand-Up Two](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-One)
 
 
 ## Exhibit in Week 12
