@@ -3,7 +3,7 @@
 
 ## Prototype
 **Link to Prototype:** [here](https://github.com/DECO3500-Team-1/Queueing)
-
+The prototype v2.0 is provided here, which can be downloaded and run without having to compile existing project files. The project files were too large and were to numerous to manually upload due to a lack of existing organic connections between Unity and GitHub. In order to run, the user has to download UnityPlayer.dll, which was one of the files to large to upload.
 
 ## Summary
 ### Problem Space
