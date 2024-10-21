@@ -3,7 +3,7 @@
 
   * [Home](https://github.com/DECO3500-Team-1/Queueing/wiki)
   * [The Project Timeline](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-Sessions)
-    * [Stand-up 1](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-One)
+    * [Stand-up 1](https://github.com/DECO3500-Team-1/Queueing/wiki/Stand%E2%80%90Up-One)
     * [Stand-up 2](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-Two)
     * [Exhibit](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-Two)
   * [Design Process Overview](https://github.com/DECO3500-Team-1/Queueing/wiki/Design-Process-Overview)
