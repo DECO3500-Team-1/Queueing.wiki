@@ -179,5 +179,11 @@ Interviews: Several interviewees expressed concerns about accessibility, particu
 Adhere to relevant accessibility standards, such as WCAG, to ensure that the solution is accessible to people with disabilities. Specifically, consider the following WCAG guidelines:
 
 
+## Reflection:
+
+Conducting primary research was a great way to understand what people were doing and thinking at the actual line at Movie World. The cold approach was the right method for interviews as we were able to ask people questions while they were experiencing it and observe the metadata from how they were answering questions. For future observations, I feel like more photographs could have been taken and analysed better as a way to pinpoint how our solution could fit in with the environment.
+
+Sitting down with potential users and Movie-World goers was a useful part later on in the project and allowed us to get an external perspective on the concept and the design. We feel that the questions could have been more inquisitive or open for the users to openly discuss their own ideas and how they would have designed things.
+
 
 
