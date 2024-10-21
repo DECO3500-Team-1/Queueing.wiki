@@ -46,7 +46,135 @@ In the last interview, the rider gave the queue experience rating of 10, largely
 **Raw Observational Interview Data:** [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observational-Interview-Data)
 
 # Experience Requirements & User Flow Diagrams during Ideation process
+## Experience Requirement: Engagement 
+The ability of the solution to actively involve patrons and prevent boredom during the queueing process.
 
+### Relevant Research:
+
+**The Impact of Technology on Perceived Wait Times:** 
+
+Studies have shown that engaging patrons with technology can significantly reduce the perceived duration of a wait.
+
+**The Role of Immersion in Engagement:** 
+
+Immersive experiences, like those created through VR and AR, can effectively distract patrons from the act of waiting, making the time pass more quickly.
+
+**The Benefits of Interactive Content:**
+
+Interactive content, such as games or challenges, can keep patrons actively engaged and prevent boredom.
+
+
+### Justifications from Observations and Interviews:
+
+Observations: Many patrons were observed to be bored or disengaged, indicating a need for more engaging activities.
+
+Interviews: Interviewees frequently expressed frustration with the lack of activities and distractions in the queue.
+ 
+### Design Implications:
+
+**Incorporate Immersive Technologies:** 
+
+Utilise VR or AR to transport patrons to a different world, distracting them from the physical queue. For example, create a VR experience where patrons can fight alongside their favourite DC heroes against villains.
+
+**Offer Interactive Experiences:** 
+
+Create interactive games or challenges that are themed to the DC Comics universe. For example, develop a quiz-based game where patrons can test their knowledge of DC characters and trivia.
+
+## Experience Requirement: Social 
+The ability of the solution to encourage social interaction and a sense of community.
+
+### Relevant Research
+
+**Shared Experiences:** 
+
+Engaging in shared experiences can strengthen social bonds and create a sense of community.
+
+**The Benefits of Collaborative Activities:** 
+
+Collaborative activities, such as multiplayer games or group challenges, can foster teamwork and cooperation.
+
+**The Importance of Social Norms:**
+
+Creating a positive and inclusive social environment can encourage patrons to interact and engage with each other.
+
+### Justifications from Observations and Interviews:
+
+Observations: Social interaction was frequently observed among patrons, indicating its importance for a positive queueing experience.
+
+Interviews: Interviewees often emphasized the importance of social interaction and community in making the queueing experience more enjoyable.
+ 
+### Design Implications:
+
+**Facilitate Social Interaction:** 
+
+Create opportunities for patrons to interact with each other, such as multiplayer games or shared experiences. For example, develop a multiplayer game where patrons can compete against each other or collaborate to achieve a common goal.
+
+**Encourage Collaboration:** 
+
+Design activities that require teamwork and cooperation. For example, create a scavenger hunt where patrons work together to find hidden clues and solve puzzles.
+
+
+## Experience Requirement: Thematic
+The alignment of the solution with the DC Comics theme and its ability to enhance the overall experience.
+
+### Relevant Research
+
+**The Impact of Immersion:** 
+
+Immersive experiences that align with the theme of an attraction can enhance the overall experience and increase satisfaction.
+
+**The Power of Storytelling:** 
+
+Storytelling can help to create a more engaging and memorable experience.
+
+**The Importance of Consistency:** 
+
+A consistent theme throughout the queue and ride can help to create a cohesive and immersive experience.
+
+### Justifications from Observations and Interviews:
+
+Observations: The current queue environment incorporates DC Comics themes, but these elements are primarily static and do not actively engage patrons.
+
+Interviews: While not directly addressed, the thematic elements could be enhanced to create a more immersive and engaging experience.
+ 
+### Design Implications:
+
+**Align with the DC Comics Theme:** 
+
+Ensure that all elements of the queue, including the interactive content, align with the DC Comics universe. For example, use DC Comics characters and villains as the central theme of the interactive experiences.
+
+**Maintain Consistency:** 
+
+Ensure that the theme is consistent throughout the queue, from the visual elements to the interactive content. Use consistent branding and messaging to reinforce the DC Comics theme.
+
+## Experience Requirement: Accessibility 
+The ability of the solution to be used by a wide range of patrons, including those with disabilities.
+
+### Relevant Research
+
+**Inclusive Design Principles:** 
+
+Inclusive design principles emphasize creating experiences that are accessible to people of all abilities.
+
+**Universal Accessibility:** 
+
+Universal accessibility aims to create experiences that are usable by everyone, regardless of their abilities.
+
+**Accessibility Standards:** 
+
+Adhering to accessibility standards, such as the Web Content Accessibility Guidelines (WCAG), can help to ensure that the solution is accessible to people with disabilities.
+
+### Justifications from Observations and Interviews:
+
+Observations: While the queue was generally accessible, some patrons mentioned challenges such as the lack of shade and the need for more seating.
+
+Interviews: Several interviewees expressed concerns about accessibility, particularly for those with mobility limitations or sensitivity to heat.
+ 
+### Design Implications:
+
+**Follow Accessibility Standards:** 
+
+Adhere to relevant accessibility standards, such as WCAG, to ensure that the solution is accessible to people with disabilities. Specifically, consider the following WCAG guidelines:
 
 
 # First Iteration of Figma Prototypes
