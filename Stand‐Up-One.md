@@ -177,5 +177,5 @@ Interviews: Several interviewees expressed concerns about accessibility, particu
 Adhere to relevant accessibility standards, such as WCAG, to ensure that the solution is accessible to people with disabilities. Specifically, consider the following WCAG guidelines:
 
 
-# First Iteration of Figma Prototypes
+
 
