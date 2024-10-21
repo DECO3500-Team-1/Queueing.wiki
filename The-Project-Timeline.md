@@ -7,6 +7,6 @@
 
 
 ## Exhibit in Week 12
-* ### [Preparing for the Exhibit](https://github.com/DECO3500-Team-1/Queueing/wiki/Preparing-for-Stand%E2%80%90Up-Two)
+* ### [Preparing for the Exhibit](https://github.com/DECO3500-Team-1/Queueing/wiki/Exhibition)
 
 [< Go Home](https://github.com/DECO3500-Team-1/Queueing/wiki/Team-Thrill-Seekers!)
