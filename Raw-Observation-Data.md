@@ -1,0 +1,32 @@
+## OBSERVATIONS
+- Watching roller coaster
+- Some people are talking
+- some groups of people are on their own phones looking down
+- some groups of people are looking at the same phone and talking
+- all leaning on side pole
+- no one with a crazy smile or excitement, even closer to the front of the line
+- a guy showing his friend something on his phone to laugh at
+- 2 women sitting on the floor in the queue
+- group playing heads up
+- some girl taking photos of plants
+- group was making shadows on the plants -- creative shadows
+- a lot of people staring blankly at nothing in particular
+- people eating cotton candy, chips and drinking a slushie
+- kid swinging from the bar
+- some kids and people trying to sit on the hand rail
+- kid flipping and swinging his water bottle 
+- good amount of sun cover for majority of line -- first 45minutes
+- about 50/50 caps or hats on
+- recounting personal stories
+- people were talking about the art work
+- lady putting backpacks on the ground in front them when they are moving 
+- only 2 pairs in the fast track lane
+- kids counting number of turns before it's their turn
+
+## ENVIRONMENT
+- Fans shooting misty air throughout the line line
+- Zig-zaggy line up
+- Queue is positioned right underneath the roller coaster
+- Large art murals around the queue with DC-specific superheroes in action poses
+- Music that can only be heard towards the front of the queue (quiet music)
+- Ride was quite loud while standing in the queue
