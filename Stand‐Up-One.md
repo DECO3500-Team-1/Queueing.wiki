@@ -16,7 +16,7 @@ The line was shaded for the first 45 minutes, with about half the crowd wearing 
 
 The queue was quieter at the back, but as people got closer to the front, faint music mingled with the ride’s noise creating a more excitable environment. The fast track lane saw little use, with only two pairs lining up over the course of the day.
 
-Raw Observational Data: [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observation-Data)
+**Raw Observational Data:** [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observation-Data)
 
 
 ![Hypercoaster Queue](https://github.com/user-attachments/assets/d0519f99-9973-4f7a-bd52-e89cd72b4a01)
@@ -43,6 +43,7 @@ In the fourth interview, the riders rated the queue experience a rating of 10, s
 In the last interview, the rider gave the queue experience rating of 10, largely because they were with friends and enjoyed having long conversations, particularly since their group included people from different cultures. This was a significant part of the interview as it insinuated a social aspect was almost vital to having a good experience. When bored, they primarily talked with each other, but if conversation wasn’t an option, they would turn to their phones, texting friends or watching TikToks. To improve the queue, they suggested allowing food, specifically ice cream, and adding more rubbish bins. They also wished for more shade to avoid the discomfort of standing in the sun.
 
 
+**Raw Observational Interview Data:** [here](https://github.com/DECO3500-Team-1/Queueing/wiki/Raw-Observational-Interview-Data)
 
 # Experience Requirements & User Flow Diagrams during Ideation process
 
